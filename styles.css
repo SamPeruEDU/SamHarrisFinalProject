@@ -3,7 +3,7 @@
    sample start file for final project - educational use only
    
    Author:   Sam Harris
-   Date:     
+   Date:     11/16/28
    
   
 
@@ -151,6 +151,9 @@ footer {
     border: 2px solid;
     border-radius: 25px;
 }
+
+
+
 
 /* navigation for footer */
 footer a:link {
